@@ -8,9 +8,9 @@
   "main": "index.js",
   "scripts": {
     "install": "lerna exec -- npm install",
-    "start:client": "lerna run --scope client start --stream",
-    "start:server": "lerna run --scope server start --stream",
-    "start": "concurrently --kill-others \"npm run start:server\" \"npm run start:client\""
+    "start:client": "node init && lerna run --scope client start --stream",
+    "start:server": "node init && lerna run --scope server start --stream",
+    "start": "node init && concurrently --kill-others \"npm run start:server\" \"npm run start:client\""
   },
   "keywords": [],
   "author": "",
